@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Game</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101827, #263b60);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .game {
+            background: #1d2b42;
+            padding: 45px;
+            width: 90%;
+            max-width: 450px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px #0005;
+        }
+
+        h1 {
+            color: #66d9ef;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
+
+        #score {
+            font-size: 50px;
+            margin: 25px;
+            color: #66d9ef;
+        }
+
+        button {
+            padding: 14px 30px;
+            border: none;
+            border-radius: 10px;
+            background: #66d9ef;
+            color: #101827;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        .back {
+            display: block;
+            margin-top: 25px;
+            color: #66d9ef;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="game">
+
+        <h1>My First Game</h1>
+
+        <p>Click the button and increase your score!</p>
+
+        <div id="score">0</div>
+
+        <button onclick="increaseScore()">
+            Click Me!
+        </button>
+
+       <a class="back" href="../index.html">
+            Back  to Portfolio
+        </a>
+
+    </div>
+
+    <script>
+        let score = 0;
+
+        function increaseScore() {
+            score++;
+
+            document.getElementById("score").textContent = score;
+        }
+    </script>
+
+</body>
+</html>

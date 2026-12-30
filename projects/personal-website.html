@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 60px 20px;
+            background: #1d2b42;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #66d9ef;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            color: #cbd5e1;
+        }
+        .skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin: 10px;
+}
+
+.skill h3 {
+    color: #66d9ef;
+    margin-top: 10px;
+}
+
+        section {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #1d2b42;
+            border: 1px solid #38e8f5;
+            border-radius: 18px;
+            box-shadow: 0 0 12px rgba(56, 232, 245, 0.4);
+            transition: 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 22px rgba(56, 232, 245, 0.7);
+        }
+
+        h2 {
+            color: #66d9ef;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.8;
+            color: #d1d5db;
+        }
+
+        .card img {
+            width: 100%;
+            max-width: 400px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            padding: 25px;
+            color: #94a3b8;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Karam Ibrahim</h1>
+        <p>Welcome to my personal website!</p>
+    </header>
+
+    <div class="card">
+        <section>
+            <h2>About Me</h2>
+
+            <img src="https://storage.googleapis.com/48877118-7272-4a4d-b302-0465d8aa4548/732c52f0-59cd-4b5e-919f-82408cafa2b8/ab5c13c9-676d-4bf8-abbd-81653dca20e9.jpg"
+            alt="Programming workspace">
+
+            <p>
+                Hello! My name is Karam Ibrahim.
+                I am from Syria.
+                I enjoy learning programming,
+                drawing and playing music.
+            </p>
+        </section>
+    </div>
+
+    <div class="card">
+    <section>
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                <h3>HTML</h3>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                <h3>CSS</h3>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Programming">
+                <h3>Programming</h3>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Creativity">
+                <h3>Creativity</h3>
+            </div>
+
+        </div>
+    </section>
+    </div>
+    <div class="card">
+        <section>
+            <h2>My Dream</h2>
+
+            <img src="https://onesoft.digital/assets/about_developer.png"
+            alt="Game developer workspace">
+
+            <p>
+                My dream is to become a professional
+                game developer and create amazing games.
+            </p>
+        </section>
+    </div>
+
+    <footer>
+        © 2026 Karam Ibrahim
+    </footer>
+
+</body>
+</html>
